@@ -20,7 +20,7 @@ export default function FaqSection() {
           </div>
           <h2 className="section-title">Frequently Asked Questions</h2>
           <p className="section-subtitle">
-            Everything you need to know about FaceTalk's purpose, community, features, and policies.
+            Everything you need to know about Studio emotion's purpose, community, features, and policies.
           </p>
         </div>
 

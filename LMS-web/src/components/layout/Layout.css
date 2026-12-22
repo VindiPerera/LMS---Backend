@@ -376,3 +376,34 @@
     grid-template-columns: 1fr;
   }
 }
+
+.brand-wordmark {
+  font-family: var(--font-heading);
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1;
+  color: var(--color-text);
+  white-space: nowrap;
+}
+
+.brand-wordmark__accent {
+  color: var(--color-primary);
+}
+
+/* Longer brand name: keep header items on one line */
+.header__link,
+.header__brand-sub,
+.header__actions .btn {
+  white-space: nowrap;
+}
+
+.header__nav {
+  gap: 18px;
+}
+
+@media (max-width: 1200px) {
+  .header__brand-sub {
+    display: none;
+  }
+}

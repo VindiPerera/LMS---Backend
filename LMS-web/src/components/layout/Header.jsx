@@ -1,6 +1,5 @@
 import { useState, useEffect } from 'react'
 import { Link, useLocation } from 'react-router-dom'
-import logo from '../../assets/images/facetalk_logo.png'
 import { IconMenu, IconClose, IconSparkles } from '../common/Icons.jsx'
 import './Layout.css'
 
@@ -25,9 +24,9 @@ export default function Header() {
   return (
     <header className={`header ${scrolled ? 'header--scrolled' : ''}`}>
       <div className="container header__inner">
-        <Link to="/" className="header__brand" aria-label="FaceTalk Home">
-          <img src={logo} alt="FaceTalk" className="header__logo-img" />
-          <span className="header__brand-sub">Language Exchange</span>
+        <Link to="/" className="header__brand" aria-label="Studio emotion Home">
+          <span className="brand-wordmark">Studio <span className="brand-wordmark__accent">emotion</span></span>
+          <span className="header__brand-sub">Photography Advice</span>
         </Link>
 
         {/* Desktop Navigation */}
@@ -54,7 +53,7 @@ export default function Header() {
         <div className="header__actions">
           <a href="/#download" className="btn btn-primary btn-sm">
             <IconSparkles size={15} />
-            <span>Get FaceTalk</span>
+            <span>Get Studio emotion</span>
           </a>
 
           <button
@@ -88,7 +87,7 @@ export default function Header() {
             <div className="header__mobile-cta">
               <a href="/#download" onClick={() => setMobileMenuOpen(false)} className="btn btn-primary" style={{ width: '100%' }}>
                 <IconSparkles size={16} />
-                <span>Download FaceTalk App</span>
+                <span>Download Studio emotion App</span>
               </a>
             </div>
           </div>
