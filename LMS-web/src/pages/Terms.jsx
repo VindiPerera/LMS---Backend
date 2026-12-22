@@ -14,7 +14,7 @@ export default function Terms() {
         {/* Header */}
         <div className="legal-header">
           <Link to="/" className="legal-header__back">
-            ← Back to FaceTalk Overview
+            ← Back to Studio emotion Overview
           </Link>
           <div className="legal-header__tag">
             <IconFileText size={14} />
@@ -24,7 +24,7 @@ export default function Terms() {
           <div className="legal-header__meta">
             <span>Last Updated: September 2026</span>
             <span>•</span>
-            <span>Applies to FaceTalk Mobile & Web Services</span>
+            <span>Applies to Studio emotion Mobile & Web Services</span>
           </div>
         </div>
 
@@ -57,37 +57,37 @@ export default function Terms() {
           <main className="legal-content">
             <div className="legal-box-highlight">
               <p>
-                <strong>Welcome to FaceTalk.</strong> By downloading, accessing, or using the FaceTalk mobile application and related web services, you agree to be bound by these Terms and Conditions. Please read them thoroughly.
+                <strong>Welcome to Studio emotion.</strong> By downloading, accessing, or using the Studio emotion mobile application and related web services, you agree to be bound by these Terms and Conditions. Please read them thoroughly.
               </p>
             </div>
 
             <section id="acceptance">
               <h2>1. Acceptance of Terms</h2>
               <p>
-                These Terms and Conditions ("Terms") constitute a legally binding agreement between you ("User", "you") and the operators of FaceTalk ("FaceTalk", "we", "our", or "us"). If you do not agree with any part of these Terms, you must immediately discontinue use of the FaceTalk application.
+                These Terms and Conditions ("Terms") constitute a legally binding agreement between you ("User", "you") and the operators of Studio emotion ("Studio emotion", "we", "our", or "us"). If you do not agree with any part of these Terms, you must immediately discontinue use of the Studio emotion application.
               </p>
             </section>
 
             <section id="eligibility">
               <h2>2. Eligibility & Accounts</h2>
               <p>
-                To register an account on FaceTalk, you must be at least 13 years old (or 16 years old in certain jurisdictions such as the European Union). By creating an account, you represent and warrant that:
+                To register an account on Studio emotion, you must be at least 13 years old (or 16 years old in certain jurisdictions such as the European Union). By creating an account, you represent and warrant that:
               </p>
               <ul>
                 <li>You provide accurate, current, and complete registration information (such as language levels and profile details).</li>
                 <li>You are solely responsible for maintaining the confidentiality of your credentials.</li>
                 <li>You are responsible for all activities conducted under your user account.</li>
-                <li>You will immediately notify FaceTalk support of any unauthorized use of your account.</li>
+                <li>You will immediately notify Studio emotion support of any unauthorized use of your account.</li>
               </ul>
             </section>
 
             <section id="purpose">
               <h2>3. Platform Purpose & Educational Scope</h2>
               <p>
-                FaceTalk is an educational and cultural social platform designed strictly to assist users in learning languages, exchanging cultural knowledge, practicing verbal conversation, and providing peer or tutor language corrections.
+                Studio emotion is an educational and cultural social platform designed strictly to assist users in learning languages, exchanging cultural knowledge, practicing verbal conversation, and providing peer or tutor language corrections.
               </p>
               <p>
-                FaceTalk is <strong>not</strong> a dating service, financial network, or political propaganda outlet. Any attempts to repurpose FaceTalk for commercial solicitation, dating solicitation, scamming, or illegal trade violate these Terms and will result in immediate permanent account termination.
+                Studio emotion is <strong>not</strong> a dating service, financial network, or political propaganda outlet. Any attempts to repurpose Studio emotion for commercial solicitation, dating solicitation, scamming, or illegal trade violate these Terms and will result in immediate permanent account termination.
               </p>
             </section>
 
@@ -101,14 +101,14 @@ export default function Terms() {
                 <li>Post or transmit sexually explicit, violent, obscene, defamatory, or unlawful materials.</li>
                 <li>Spam users with repetitive messages, external affiliate links, cryptocurrency schemes, or marketing campaigns.</li>
                 <li>Impersonate any person, educator, administrator, or organization.</li>
-                <li>Attempt to reverse-engineer, decompile, or extract the source code of the FaceTalk app.</li>
+                <li>Attempt to reverse-engineer, decompile, or extract the source code of the Studio emotion app.</li>
               </ul>
             </section>
 
             <section id="voice-rooms">
               <h2>5. Voice Rooms & Audio Etiquette</h2>
               <p>
-                FaceTalk provides interactive Drop-in Voice Rooms for audio conversations. When participating in Voice Rooms:
+                Studio emotion provides interactive Drop-in Voice Rooms for audio conversations. When participating in Voice Rooms:
               </p>
               <ul>
                 <li>Hosts have the authority to moderate room speakers, mute disruptive participants, or remove members violating room guidelines.</li>
@@ -120,7 +120,7 @@ export default function Terms() {
             <section id="subscriptions">
               <h2>6. In-App VIP Memberships & Payments</h2>
               <p>
-                While core language exchange features are free, FaceTalk offers an optional VIP subscription providing premium perks (such as unlimited translations, advanced partner search filters, and room hosting badges).
+                While core language exchange features are free, Studio emotion offers an optional VIP subscription providing premium perks (such as unlimited translations, advanced partner search filters, and room hosting badges).
               </p>
               <p>
                 Subscriptions purchased through third-party application stores (e.g., Apple App Store or Google Play Store) are subject to the payment terms of the respective platform. Subscriptions automatically renew unless cancelled at least 24 hours prior to the end of the current billing cycle. Please review our <Link to="/refund"><strong>Refund Policy</strong></Link> for comprehensive refund conditions.
@@ -130,10 +130,10 @@ export default function Terms() {
             <section id="intellectual-prop">
               <h2>7. Intellectual Property Rights</h2>
               <p>
-                The FaceTalk name, logo, visual design, custom UI components, software algorithms, and trademarks are the exclusive property of FaceTalk and its licensors.
+                The Studio emotion name, logo, visual design, custom UI components, software algorithms, and trademarks are the exclusive property of Studio emotion and its licensors.
               </p>
               <p>
-                You retain ownership of any text, audio snippets, or pictures you upload to your profile or Moments feed ("User Content"). By submitting User Content, you grant FaceTalk a worldwide, non-exclusive, royalty-free license to store, display, and transmit such content solely for the purpose of operating and enhancing the platform.
+                You retain ownership of any text, audio snippets, or pictures you upload to your profile or Moments feed ("User Content"). By submitting User Content, you grant Studio emotion a worldwide, non-exclusive, royalty-free license to store, display, and transmit such content solely for the purpose of operating and enhancing the platform.
               </p>
             </section>
 
@@ -147,10 +147,10 @@ export default function Terms() {
             <section id="disclaimer">
               <h2>9. Disclaimers & Limitation of Liability</h2>
               <p>
-                FaceTalk is provided on an "AS IS" and "AS AVAILABLE" basis without warranties of any kind. While we actively moderate user accounts, we do not guarantee the fluency, identity, or behavior of any user or partner you encounter on the platform.
+                Studio emotion is provided on an "AS IS" and "AS AVAILABLE" basis without warranties of any kind. While we actively moderate user accounts, we do not guarantee the fluency, identity, or behavior of any user or partner you encounter on the platform.
               </p>
               <p>
-                To the maximum extent permitted by applicable law, FaceTalk shall not be liable for any indirect, incidental, punitive, or consequential damages resulting from your use of the application.
+                To the maximum extent permitted by applicable law, Studio emotion shall not be liable for any indirect, incidental, punitive, or consequential damages resulting from your use of the application.
               </p>
             </section>
 
@@ -160,11 +160,11 @@ export default function Terms() {
                 If you have questions, feedback, or concerns regarding these Terms & Conditions, please contact our legal and support team:
               </p>
               <div className="legal-box-highlight">
-                <p><strong>FaceTalk Legal & Support Department</strong></p>
-                <p>Email: <code>support@facetalk-app.com</code> / <code>legal@facetalk-app.com</code></p>
+                <p><strong>Studio emotion Legal & Support Department</strong></p>
+                <p>Email: <code>studioemotion87@gmail.com</code></p>
                 <p>Phone: <code>+94 77 555 9738</code></p>
-                <p>Address: 37/9, Mahakatuwana Rd, Homagama, Western Province, Sri Lanka</p>
-                <p>Platform: FaceTalk LMS Mobile Application</p>
+                <p>Address: 17E, 1/1, Stanly Thilakarathna Mawatha, Nugegoda, Sri Lanka</p>
+                <p>Platform: Studio emotion LMS Mobile Application</p>
               </div>
             </section>
           </main>

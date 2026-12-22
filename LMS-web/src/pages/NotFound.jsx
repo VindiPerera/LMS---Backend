@@ -24,7 +24,7 @@ export default function NotFound() {
         </p>
         <div style={{ display: 'flex', gap: '12px', justifyContent: 'center', flexWrap: 'wrap' }}>
           <Link to="/" className="btn btn-primary">
-            <span>Return to FaceTalk Home</span>
+            <span>Return to Studio emotion Home</span>
             <IconArrowRight size={16} />
           </Link>
           <Link to="/terms" className="btn btn-secondary">

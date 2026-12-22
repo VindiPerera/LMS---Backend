@@ -21,15 +21,15 @@ export default function CtaSection() {
           <div className="cta-card__content">
             <div className="cta-card__badge">
               <IconSparkles size={14} />
-              <span>Start Speaking Today</span>
+              <span>Start Shooting Today</span>
             </div>
 
             <h2 className="cta-card__title">
-              Ready to Practice Real Conversations?
+              Ready to Level Up Your Photography?
             </h2>
 
             <p className="cta-card__desc">
-              Join more than 500,000 language learners and native speakers. Download FaceTalk free and unlock a world of authentic connections.
+              Join more than 500,000 photography students and mentors. Download Studio emotion free and unlock expert advice for every shot.
             </p>
 
             <div className="cta-card__buttons">
@@ -39,7 +39,7 @@ export default function CtaSection() {
                 onClick={() => setDownloadModal(true)}
               >
                 <IconSmartphone size={20} />
-                <span>Download FaceTalk Mobile</span>
+                <span>Download Studio emotion Mobile</span>
               </button>
 
               <button
@@ -78,8 +78,8 @@ export default function CtaSection() {
             >
               ✕
             </button>
-            <img src={appIcon} alt="FaceTalk App" className="download-modal__app-icon" />
-            <h3 className="download-modal__title">Get FaceTalk for Mobile</h3>
+            <img src={appIcon} alt="Studio emotion App" className="download-modal__app-icon" />
+            <h3 className="download-modal__title">Get Studio emotion for Mobile</h3>
             <p className="download-modal__subtitle">
               Scan the QR code with your smartphone camera to install the mobile app directly.
             </p>

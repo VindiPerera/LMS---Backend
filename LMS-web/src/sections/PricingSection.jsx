@@ -3,16 +3,16 @@ import { IconSparkles, IconCheck, IconLock } from '../components/common/Icons.js
 import './PricingSection.css'
 
 const pricingFeatures = [
-  { label: 'Unlimited AI Translation & Original Subtitles', free: '5 times/day', vip: 'Unlimited' },
+  { label: 'Unlimited AI Photo Analysis & Edit Tips', free: '5 times/day', vip: 'Unlimited' },
   { label: 'Unlock Visitors Page', free: false, vip: true },
   { label: 'Search Nearby Users', free: false, vip: true },
   { label: '9x Exposure Boost', free: false, vip: 'Up to 9x' },
-  { label: 'Meet More Native Speakers', free: '1 of each', vip: '3 of each' },
-  { label: 'Unlimited Live & Voice Room', free: false, vip: true },
+  { label: 'Meet More Mentors', free: '1 of each', vip: '3 of each' },
+  { label: 'Unlimited Live & Critique Room', free: false, vip: true },
   { label: 'Search Around the World', free: false, vip: true },
-  { label: 'Filter Partners by Gender', free: false, vip: true },
-  { label: 'Get More Language Partners', free: '10/day', vip: '25/day' },
-  { label: 'View Nearby Moments', free: false, vip: true },
+  { label: 'Filter Mentors by Genre', free: false, vip: true },
+  { label: 'Get More Photo Reviews', free: '10/day', vip: '25/day' },
+  { label: 'View Nearby Photo Moments', free: false, vip: true },
 ]
 
 function PlanCell({ value, vip = false }) {
@@ -44,8 +44,8 @@ export default function PricingSection() {
           </div>
           <h2 className="section-title">Simple, Transparent Pricing</h2>
           <p className="section-subtitle">
-            Start speaking for free, or upgrade to VIP for unlimited translations, priority exposure,
-            and more ways to connect with language partners worldwide.
+            Start learning for free, or upgrade to VIP for unlimited mentor reviews, priority exposure,
+            and more ways to connect with photographers worldwide.
           </p>
         </div>
 

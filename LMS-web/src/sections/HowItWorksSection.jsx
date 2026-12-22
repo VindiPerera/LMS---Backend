@@ -12,9 +12,9 @@ export default function HowItWorksSection() {
             <IconSparkles size={14} />
             <span>Effortless Learning</span>
           </div>
-          <h2 className="section-title">How FaceTalk Works in 3 Steps</h2>
+          <h2 className="section-title">How Studio emotion Works in 3 Steps</h2>
           <p className="section-subtitle">
-            From your very first tap to holding natural conversations with native speakers across time zones.
+            From your very first tap to getting expert advice from photographers across time zones.
           </p>
         </div>
 
