@@ -15,9 +15,9 @@ export default function BentoFeatures() {
   const [correctionAccepted, setCorrectionAccepted] = useState(false)
 
   const voiceRoomTopics = [
-    { title: 'Tokyo ➔ London English Café', level: 'Intermediate', count: 18, flag: '🇬🇧 🇯🇵' },
-    { title: 'Spanish for Daily Travel', level: 'Beginner Friendly', count: 24, flag: '🇪🇸 🇲🇽' },
-    { title: 'JLPT N2 Grammar Clinic', level: 'Advanced', count: 12, flag: '🇯🇵 🌏' },
+    { title: 'Golden Hour Portrait Clinic', level: 'Intermediate', count: 18, flag: '📷 🌅' },
+    { title: 'Smartphone Photography Basics', level: 'Beginner Friendly', count: 24, flag: '📱 ✨' },
+    { title: 'Studio Lighting Masterclass', level: 'Advanced', count: 12, flag: '💡 🎞️' },
   ]
 
   return (
@@ -29,9 +29,9 @@ export default function BentoFeatures() {
             <IconSparkles size={14} />
             <span>Interactive Features</span>
           </div>
-          <h2 className="section-title">Master Any Language with Human Connection</h2>
+          <h2 className="section-title">Master Photography with Expert Advice</h2>
           <p className="section-subtitle">
-            FaceTalk brings real immersion to your pocket with live audio spaces, collaborative corrections, and personalized learning streaks.
+            Studio emotion brings real mentorship to your pocket with live critique rooms, photo feedback, and personalized practice streaks.
           </p>
         </div>
 
@@ -41,11 +41,11 @@ export default function BentoFeatures() {
           <div className="bento-card bento-card--voiceroom">
             <div className="bento-card__badge">
               <IconMic size={14} />
-              <span>Live Audio</span>
+              <span>Live Sessions</span>
             </div>
-            <h3 className="bento-card__heading">Drop-in Voice Rooms</h3>
+            <h3 className="bento-card__heading">Live Critique Rooms</h3>
             <p className="bento-card__desc">
-              Listen in or take the mic. Practice speaking freely in relaxed group discussions hosted by native speakers and educators.
+              Listen in or share your shots. Get advice in relaxed group sessions hosted by experienced photographers and educators.
             </p>
 
             {/* Interactive Voice Room Simulator */}
@@ -88,11 +88,11 @@ export default function BentoFeatures() {
           <div className="bento-card bento-card--corrections">
             <div className="bento-card__badge">
               <IconCheck size={14} />
-              <span>Smart Corrections</span>
+              <span>Smart Feedback</span>
             </div>
-            <h3 className="bento-card__heading">In-Line Corrections</h3>
+            <h3 className="bento-card__heading">In-Photo Feedback</h3>
             <p className="bento-card__desc">
-              Get gentle feedback right inside the chat bubble. Native partners correct sentences with side-by-side explanations.
+              Get gentle advice right inside the chat. Mentors suggest better settings with side-by-side explanations.
             </p>
 
             {/* Interactive Correction Widget */}
@@ -106,11 +106,11 @@ export default function BentoFeatures() {
               <div className="correction-box__body">
                 {correctionAccepted ? (
                   <div className="correction-sentence sentence--accepted">
-                    "I look forward to <span className="highlight-green">meeting</span> you tomorrow!"
+                    "Exposure <span className="highlight-green">-0.7 EV</span> to keep the sky detail!"
                   </div>
                 ) : (
                   <div className="correction-sentence">
-                    "I look forward to <span className="highlight-red">meet</span> you tomorrow!"
+                    "Exposure <span className="highlight-red">+1.0 EV</span> to keep the sky detail!"
                   </div>
                 )}
               </div>
@@ -121,7 +121,7 @@ export default function BentoFeatures() {
                   onClick={() => setCorrectionAccepted(!correctionAccepted)}
                 >
                   <IconCheck size={14} />
-                  <span>{correctionAccepted ? 'Reset Sentence' : 'Accept Native Correction'}</span>
+                  <span>{correctionAccepted ? 'Reset Sentence' : 'Accept Mentor Suggestion'}</span>
                 </button>
               </div>
             </div>
@@ -131,24 +131,24 @@ export default function BentoFeatures() {
           <div className="bento-card bento-card--exchange">
             <div className="bento-card__badge">
               <IconUsers size={14} />
-              <span>50/50 Balance</span>
+              <span>1-on-1 Mentoring</span>
             </div>
-            <h3 className="bento-card__heading">Smart Partner Match</h3>
+            <h3 className="bento-card__heading">Smart Mentor Match</h3>
             <p className="bento-card__desc">
-              Automatic pairing matching your target language with partners fluent in it, ensuring fair speaking time for both sides.
+              Automatic pairing with mentors skilled in the style you want to learn, ensuring focused time for every question.
             </p>
 
             <div className="exchange-gauge-box">
               <div className="exchange-pair">
                 <div className="exchange-lang">
-                  <span className="exchange-flag">🇺🇸</span>
-                  <span className="exchange-name">English</span>
+                  <span className="exchange-flag">📷</span>
+                  <span className="exchange-name">Your Shots</span>
                   <span className="exchange-time">15 min</span>
                 </div>
                 <div className="exchange-divider">⇄</div>
                 <div className="exchange-lang">
-                  <span className="exchange-flag">🇪🇸</span>
-                  <span className="exchange-name">Spanish</span>
+                  <span className="exchange-flag">🎓</span>
+                  <span className="exchange-name">Mentor Review</span>
                   <span className="exchange-time">15 min</span>
                 </div>
               </div>
@@ -157,7 +157,7 @@ export default function BentoFeatures() {
                 <div className="progress-half progress-half--right" />
               </div>
               <div className="exchange-balanced-note">
-                <IconCheck size={13} className="text-green" /> Perfect 1:1 Exchange Time
+                <IconCheck size={13} className="text-green" /> Perfect 1:1 Review Time
               </div>
             </div>
           </div>
@@ -168,9 +168,9 @@ export default function BentoFeatures() {
               <IconGlobe size={14} />
               <span>Community Feed</span>
             </div>
-            <h3 className="bento-card__heading">Global Moments & Cultural Exchange</h3>
+            <h3 className="bento-card__heading">Global Photo Moments & Sharing</h3>
             <p className="bento-card__desc">
-              Post audio snippets, photography, and cultural queries. Native speakers in that country leave voice comments, translations, and warm cheer.
+              Post photos, behind-the-scenes clips, and technique questions. Photographers worldwide leave voice comments, tips, and warm cheer.
             </p>
 
             <div className="moments-mini-feed">
@@ -179,11 +179,11 @@ export default function BentoFeatures() {
                   <span className="moment-avatar">🇩🇪</span>
                   <div>
                     <div className="moment-name">Hannah (Berlin)</div>
-                    <div className="moment-sub">Learning Japanese • 2h ago</div>
+                    <div className="moment-sub">Learning Street Photography • 2h ago</div>
                   </div>
                 </div>
                 <p className="moment-text">
-                  "Today I tried ordering matcha in Kyoto using Japanese only! How does my accent sound?"
+                  "Today I shot street scenes in Kyoto with only a 35mm lens! How is my composition?"
                 </p>
                 <div className="moment-audio-pill">
                   <span className="audio-play-icon">▶</span>
@@ -198,11 +198,11 @@ export default function BentoFeatures() {
           <div className="bento-card bento-card--growth bento-card--wide">
             <div className="bento-card__badge">
               <IconFlame size={14} />
-              <span>Fluency Score</span>
+              <span>Skill Score</span>
             </div>
-            <h3 className="bento-card__heading">Fluency Growth & Daily Streaks</h3>
+            <h3 className="bento-card__heading">Skill Growth & Daily Streaks</h3>
             <p className="bento-card__desc">
-              Track retention, vocabulary milestones, and daily voice time. Consistent daily practice boosts your fluency score and unlock badges.
+              Track your progress, technique milestones, and daily practice time. Consistent daily practice boosts your skill score and unlocks badges.
             </p>
 
             {/* Arc / Semi-circle Gauge matching reference image */}
@@ -234,7 +234,7 @@ export default function BentoFeatures() {
                 </svg>
                 <div className="gauge-score">
                   <span className="gauge-number">84</span>
-                  <span className="gauge-label">Fluency Index</span>
+                  <span className="gauge-label">Skill Index</span>
                 </div>
               </div>
 
@@ -244,11 +244,11 @@ export default function BentoFeatures() {
                   <span className="stat-val text-orange">🔥 24 Days</span>
                 </div>
                 <div className="growth-stat">
-                  <span className="stat-label">Words Mastered</span>
-                  <span className="stat-val">840 Words</span>
+                  <span className="stat-label">Photos Reviewed</span>
+                  <span className="stat-val">840 Photos</span>
                 </div>
                 <div className="growth-stat">
-                  <span className="stat-label">Speaking Time</span>
+                  <span className="stat-label">Practice Time</span>
                   <span className="stat-val">38.5 Hours</span>
                 </div>
               </div>

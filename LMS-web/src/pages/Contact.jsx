@@ -15,7 +15,7 @@ export default function Contact() {
         {/* Header */}
         <div className="legal-header">
           <Link to="/" className="legal-header__back">
-            ← Back to FaceTalk Overview
+            ← Back to Studio emotion Overview
           </Link>
           <div className="legal-header__tag">
             <IconHeadphones size={14} />
@@ -23,7 +23,7 @@ export default function Contact() {
           </div>
           <h1 className="legal-header__title">Contact Us</h1>
           <p className="contact-intro">
-            Have a question about FaceTalk, your VIP membership, or a billing issue? Reach our team
+            Have a question about Studio emotion, your VIP membership, or a billing issue? Reach our team
             through any of the channels below and we'll get back to you as soon as possible.
           </p>
         </div>
@@ -44,7 +44,7 @@ export default function Contact() {
               <IconMail size={20} />
             </span>
             <h3 className="contact-card__title">Email Us</h3>
-            <a href="mailto:facetalk87@gmail.com" className="contact-card__value">facetalk87@gmail.com</a>
+            <a href="mailto:studioemotion87@gmail.com" className="contact-card__value">studioemotion87@gmail.com</a>
             <p className="contact-card__note">General inquiries, support & billing</p>
           </div>
 
@@ -54,14 +54,14 @@ export default function Contact() {
             </span>
             <h3 className="contact-card__title">Our Address</h3>
             <p className="contact-card__value contact-card__value--address">
-              37/9, Mahakatuwana Rd, Homagama, Western Province, Sri Lanka
+              17E, 1/1, Stanly Thilakarathna Mawatha, Nugegoda, Sri Lanka
             </p>
           </div>
         </div>
 
         <div className="legal-box-highlight contact-support-note">
           <p>
-            <strong>FaceTalk Support Team</strong> — For VIP membership, payment, or refund-related
+            <strong>Studio emotion Support Team</strong> — For VIP membership, payment, or refund-related
             questions, please see our{' '}
             <Link to="/refund" style={{ color: 'var(--color-primary)', fontWeight: 600 }}>Refund Policy</Link>{' '}
             or contact us directly using the details above.

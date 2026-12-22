@@ -4,14 +4,14 @@ import './TrustBar.css'
 
 export default function TrustBar() {
   const popularLanguages = [
-    { name: 'English', code: 'EN', flag: '🇺🇸' },
-    { name: 'Spanish', code: 'ES', flag: '🇪🇸' },
-    { name: 'Japanese', code: 'JA', flag: '🇯🇵' },
-    { name: 'French', code: 'FR', flag: '🇫🇷' },
-    { name: 'German', code: 'DE', flag: '🇩🇪' },
-    { name: 'Korean', code: 'KO', flag: '🇰🇷' },
-    { name: 'Mandarin', code: 'ZH', flag: '🇨🇳' },
-    { name: 'Italian', code: 'IT', flag: '🇮🇹' },
+    { name: 'Portrait', code: 'PT', flag: '🧑' },
+    { name: 'Landscape', code: 'LS', flag: '🏞️' },
+    { name: 'Street', code: 'ST', flag: '🏙️' },
+    { name: 'Wildlife', code: 'WL', flag: '🦁' },
+    { name: 'Wedding', code: 'WD', flag: '💍' },
+    { name: 'Product', code: 'PR', flag: '📦' },
+    { name: 'Macro', code: 'MC', flag: '🌸' },
+    { name: 'Astro', code: 'AS', flag: '🌌' },
   ]
 
   return (
@@ -19,7 +19,7 @@ export default function TrustBar() {
       <div className="container">
         {/* Subtle trust title */}
         <p className="trustbar__label">
-          Trusted by language learners, educators, and polyglots across the globe
+          Trusted by photography students, educators, and creators across the globe
         </p>
 
         {/* Stats Grid */}

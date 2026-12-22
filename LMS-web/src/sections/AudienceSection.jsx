@@ -39,9 +39,9 @@ export default function AudienceSection() {
             <IconUsers size={14} />
             <span>Target Community</span>
           </div>
-          <h2 className="section-title">Who is FaceTalk Built For?</h2>
+          <h2 className="section-title">Who is Studio emotion Built For?</h2>
           <p className="section-subtitle">
-            Whether you are preparing for a critical exam, relocating across the globe, or sharing your native tongue, FaceTalk adapts to your exact goals.
+            Whether you are preparing for an exam, building a portfolio, or sharing your expertise, Studio emotion adapts to your exact goals.
           </p>
         </div>
 
@@ -108,11 +108,11 @@ export default function AudienceSection() {
                 </div>
                 <div className="perk-item">
                   <span className="perk-bullet" />
-                  <span>Customizable fluency goals</span>
+                  <span>Customizable skill goals</span>
                 </div>
               </div>
               <div className="stat-box__tagline">
-                Join 500,000+ members speaking daily on FaceTalk
+                Join 500,000+ members learning daily on Studio emotion
               </div>
             </div>
           </div>
