@@ -11,54 +11,54 @@ export const navLinks = [
 export const audiencePersonas = [
   {
     id: 'students',
-    title: 'Students & Test Takers',
-    badge: 'Academic & Fluency',
-    description: 'Break free from passive textbook memorization. Practice speaking with native peers for IELTS, TOEFL, JLPT, and university exams.',
+    title: 'Photography Student & Beginner',
+    badge: 'Academic & Portfolio',
+    description: 'Go beyond textbook theory. Get practical advice on composition, lighting, and editing for your coursework, assignments, and exams.',
     points: [
-      'Speak in real-time with native speakers your own age',
-      'Receive instant grammar & pronunciation corrections',
-      'Build confidence for oral exams and study abroad',
+      'Get real-time advice from experienced photographers',
+      'Receive instant feedback on composition & exposure',
+      'Build confidence for portfolio reviews and exams',
     ],
-    highlight: '94% of student users report higher oral exam scores',
+    highlight: '94% of student users report stronger portfolio grades',
     tagColor: '#7B68F4',
   },
   {
     id: 'native-speakers',
-    title: 'Language Partners & Polyglots',
-    badge: 'Cultural Exchange',
-    description: 'Share your native language while practicing your target language. Connect authentically with genuine friends worldwide.',
+    title: 'Hobbyist & Enthusiast',
+    badge: 'Creative Exchange',
+    description: 'Share your favourite shots and learn from others. Swap tips and techniques with photographers who love the same style.',
     points: [
-      'Fair 50/50 language exchange time balancing',
-      'Filter partners by shared hobbies, interests, and goals',
-      'One-tap icebreaker and native audio clips',
+      'Fair two-way feedback on every photo you share',
+      'Filter peers by camera, genre, and skill level',
+      'One-tap photo critique requests and quick tips',
     ],
     highlight: 'Over 120+ countries connected daily',
     tagColor: '#2ECC71',
   },
   {
     id: 'tutors',
-    title: 'Teachers & Language Coaches',
+    title: 'Mentor & Photography Coach',
     badge: 'Education & Community',
-    description: 'Host lively drop-in voice rooms, lead topical group workshops, and support learners with professional corrections and feedback.',
+    description: 'Host live critique sessions, lead hands-on group workshops, and guide students with professional advice and feedback.',
     points: [
-      'Create public or moderated private Voice Rooms',
-      'Pin learning materials and vocabulary in room chat',
-      'Grow a dedicated international student following',
+      'Create public or moderated private Critique Rooms',
+      'Pin lesson notes and shooting guides in room chat',
+      'Grow a dedicated student following worldwide',
     ],
-    highlight: 'Ideal companion tool for online educators',
+    highlight: 'Ideal companion tool for photography educators',
     tagColor: '#E8A23C',
   },
   {
     id: 'expats',
-    title: 'Expats & Global Professionals',
-    badge: 'Career & Relocation',
-    description: 'Master everyday local phrases, business etiquette, and workplace idioms before moving abroad or joining a global team.',
+    title: 'Creator & Freelancer',
+    badge: 'Career & Clients',
+    description: 'Sharpen your pricing, client workflow, and editing speed before taking on paid shoots or joining a studio team.',
     points: [
-      'Acquire colloquial slang and native nuances',
-      'Simulate job interviews and business presentations',
-      'Find local guides in your destination city',
+      'Learn lighting setups used by working pros',
+      'Practice client briefs and portfolio presentations',
+      'Find local photographers to shoot with',
     ],
-    highlight: '85% faster adaptation to foreign language work environments',
+    highlight: '85% faster progress to paid photography work',
     tagColor: '#4FA8FF',
   },
 ]
@@ -104,40 +104,40 @@ export const keyFeatures = [
 export const howItWorksSteps = [
   {
     step: '01',
-    title: 'Set Your Languages',
-    description: 'Select your native tongue and the language you want to master. Add your current level and personal interests.',
+    title: 'Set Your Goals',
+    description: 'Select your skill level and the photography style you want to master. Add your camera gear and personal interests.',
   },
   {
     step: '02',
     title: 'Discover & Connect',
-    description: 'Drop into active Voice Rooms, send an instant icebreaker, or match with verified native speakers worldwide.',
+    description: 'Join live Critique Rooms, ask a quick question, or match with verified mentors worldwide.',
   },
   {
     step: '03',
-    title: 'Speak & Improve Daily',
-    description: 'Use real-time audio, text chat, speech aids, and interactive corrections to achieve effortless conversational fluency.',
+    title: 'Shoot & Improve Daily',
+    description: 'Use live sessions, chat, photo feedback, and step-by-step tips to build confident, professional photography skills.',
   },
 ]
 
 export const faqs = [
   {
-    question: 'What is FaceTalk and what is it used for?',
-    answer: 'FaceTalk is a dedicated mobile language exchange and interactive learning platform. It connects language learners with native speakers and certified teachers around the globe. Users practice speaking via live voice rooms, 1-on-1 chats, cultural moments, and collaborative corrections.',
+    question: 'What is Studio emotion and what is it used for?',
+    answer: 'Studio emotion is a dedicated mobile advice and learning platform for photography students. It connects learners with experienced photographers and certified teachers around the globe. Users get advice via live critique rooms, 1-on-1 chats, photo moments, and collaborative feedback.',
   },
   {
-    question: 'Who should use FaceTalk?',
-    answer: 'FaceTalk is designed for anyone passionate about languages: academic students preparing for tests (IELTS/JLPT/TOEFL), native speakers seeking authentic cultural exchange, teachers and tutors hosting interactive speaking rooms, and professionals/expats living or working internationally.',
+    question: 'Who should use Studio emotion?',
+    answer: 'Studio emotion is designed for anyone passionate about photography: students preparing for coursework and exams, hobbyists looking to improve, mentors and teachers hosting live critique rooms, and creators building a career in photography.',
   },
   {
-    question: 'Is FaceTalk free to use?',
-    answer: 'Yes! Core language exchange features — including 1-on-1 messaging, joining voice rooms, viewing moments, and receiving community corrections — are completely free. We also offer an optional VIP subscription for power learners wanting unlimited daily translations, advanced search filters, and premium room hosting.',
+    question: 'Is Studio emotion free to use?',
+    answer: 'Yes! Core features — including 1-on-1 messaging, joining critique rooms, viewing photo moments, and receiving community feedback — are completely free. We also offer an optional VIP subscription for dedicated learners wanting unlimited mentor reviews, advanced search filters, and premium room hosting.',
   },
   {
-    question: 'How do in-line corrections work?',
-    answer: 'When chatting with a partner, either user can press on a sentence and tap "Correct". FaceTalk shows the original vs revised phrasing with color-coded strike-throughs and clear explanations, making language feedback friendly and natural.',
+    question: 'How does photo feedback work?',
+    answer: 'When chatting with a mentor, either user can press on a photo and tap "Feedback". Studio emotion shows the original vs suggested settings side by side with clear explanations, making photography advice friendly and easy to follow.',
   },
   {
-    question: 'How does FaceTalk protect safety and privacy?',
+    question: 'How does Studio emotion protect safety and privacy?',
     answer: 'We enforce strict Community Guidelines and zero-tolerance policies against harassment and scamming. Our app includes built-in profanity filters, one-tap report/block tools, QR-based friend verification, and secure cloud encryption via Firebase.',
   },
   {
@@ -147,8 +147,8 @@ export const faqs = [
 ]
 
 export const platformStats = [
-  { value: '500K+', label: 'Active Learners' },
+  { value: '500K+', label: 'Active Students' },
   { value: '120+', label: 'Countries Represented' },
-  { value: '35+', label: 'Languages' },
+  { value: '35+', label: 'Photo Genres' },
   { value: '4.9 ★', label: 'Average User Rating' },
 ]

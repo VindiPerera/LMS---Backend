@@ -23,24 +23,24 @@ export default function HeroSection() {
         {/* Top Announcement Badge */}
         <div className="hero__badge">
           <IconSparkles size={14} />
-          <span>The Next-Gen Language Exchange & Voice LMS</span>
+          <span>The Next-Gen Photography Advice & Learning App</span>
         </div>
 
         {/* Headings - Reference Inspired */}
         <h1 className="hero__title">
-          Connect Naturally, <br />
-          <span className="hero__title-accent">Learn Languages with Confidence</span>
+          Create Freely, <br />
+          <span className="hero__title-accent">Grow Your Photography Skills</span>
         </h1>
 
         <p className="hero__subtitle">
-          Practice speaking with native speakers and passionate educators worldwide.
-          Join drop-in voice rooms, get friendly in-line corrections, and build lasting conversational fluency.
+          Get practical advice from experienced photographers and passionate educators worldwide.
+          Join live critique rooms, get friendly feedback on your shots, and build lasting creative skills.
         </p>
 
         {/* Action CTAs */}
         <div className="hero__actions">
           <a href="#download" className="btn btn-primary btn-lg">
-            <span>Get FaceTalk Free</span>
+            <span>Get Studio emotion Free</span>
             <IconArrowRight size={18} />
           </a>
           <a href="#features" className="btn btn-secondary btn-lg">
@@ -53,7 +53,7 @@ export default function HeroSection() {
           {/* Floating Widget 1: Top Left - Language Compatibility */}
           <div className="floating-card floating-card--top-left animate-float">
             <div className="floating-card__header">
-              <span className="floating-card__label">Partner Match</span>
+              <span className="floating-card__label">Mentor Match</span>
               <span className="floating-card__pill">98% Fit</span>
             </div>
             <div className="floating-card__content">
@@ -72,7 +72,7 @@ export default function HeroSection() {
           <div className="floating-card floating-card--top-right animate-float" style={{ animationDelay: '1.2s' }}>
             <div className="floating-card__header">
               <div className="floating-card__live-dot" />
-              <span className="floating-card__label">Tokyo & London Voice Room</span>
+              <span className="floating-card__label">Live Lighting Workshop</span>
             </div>
             <div className="floating-card__wave">
               <span className="wave-bar bar-1" />
@@ -81,21 +81,21 @@ export default function HeroSection() {
               <span className="wave-bar bar-4" />
               <span className="wave-bar bar-5" />
             </div>
-            <div className="floating-card__subtext">14 Speakers Active Now</div>
+            <div className="floating-card__subtext">14 Students Active Now</div>
           </div>
 
           {/* Floating Widget 3: Bottom Left - Smart Correction */}
           <div className="floating-card floating-card--bottom-left animate-float" style={{ animationDelay: '2.5s' }}>
             <div className="floating-card__header">
               <IconCheck size={14} className="text-green" />
-              <span className="floating-card__label">Instant In-Line Correction</span>
+              <span className="floating-card__label">Instant Photo Feedback</span>
             </div>
             <div className="floating-card__correction">
-              <span className="correction__del">I am agree with you</span>
+              <span className="correction__del">Centered subject</span>
               <span className="correction__arrow">➔</span>
-              <span className="correction__add">I agree with you</span>
+              <span className="correction__add">Rule of thirds</span>
             </div>
-            <div className="floating-card__subtext">Corrected by Elena (Native English)</div>
+            <div className="floating-card__subtext">Suggested by Elena (Pro Photographer)</div>
           </div>
 
           {/* Floating Widget 4: Bottom Right - Streak Counter */}
@@ -104,8 +104,8 @@ export default function HeroSection() {
               <IconFlame size={16} className="text-orange" />
               <span className="floating-card__label">24-Day Streak</span>
             </div>
-            <div className="floating-card__streak-value">+420 Minutes Spoken</div>
-            <div className="floating-card__streak-status">Fluency Score: 88/100</div>
+            <div className="floating-card__streak-value">+420 Photos Reviewed</div>
+            <div className="floating-card__streak-status">Skill Score: 88/100</div>
           </div>
 
           {/* Central Mobile Phone Mockup */}
@@ -132,8 +132,8 @@ export default function HeroSection() {
                 <div className="phone-mockup__app-brand">
                   <img src={appIcon} alt="App" className="phone-mockup__logo-badge" />
                   <div>
-                    <div className="phone-mockup__app-title">FaceTalk</div>
-                    <div className="phone-mockup__app-subtitle">Live Language Room</div>
+                    <div className="phone-mockup__app-title">Studio emotion</div>
+                    <div className="phone-mockup__app-subtitle">Live Critique Room</div>
                   </div>
                 </div>
                 <div className="phone-mockup__header-action">
@@ -148,14 +148,14 @@ export default function HeroSection() {
                   className={`phone-tab ${activeTab === 'voiceroom' ? 'phone-tab--active' : ''}`}
                   onClick={() => setActiveTab('voiceroom')}
                 >
-                  Voice Room
+                  Live Room
                 </button>
                 <button
                   type="button"
                   className={`phone-tab ${activeTab === 'chat' ? 'phone-tab--active' : ''}`}
                   onClick={() => setActiveTab('chat')}
                 >
-                  Chat & Fix
+                  Chat & Tips
                 </button>
               </div>
 
@@ -163,7 +163,7 @@ export default function HeroSection() {
               {activeTab === 'voiceroom' ? (
                 <div className="phone-mockup__room-view">
                   <div className="room-topic-badge">
-                    <span>☕ Daily English Conversation & Slang</span>
+                    <span>📷 Golden Hour Portrait Lighting</span>
                   </div>
 
                   {/* Speaker Grid */}
@@ -176,17 +176,17 @@ export default function HeroSection() {
                     <div className="speaker-tile">
                       <div className="speaker-avatar">🇫🇷</div>
                       <div className="speaker-name">Lucas</div>
-                      <div className="speaker-tag">Learner</div>
+                      <div className="speaker-tag">Student</div>
                     </div>
                     <div className="speaker-tile">
                       <div className="speaker-avatar">🇰🇷</div>
                       <div className="speaker-name">Minho</div>
-                      <div className="speaker-tag">Learner</div>
+                      <div className="speaker-tag">Student</div>
                     </div>
                     <div className="speaker-tile">
                       <div className="speaker-avatar">🇪🇸</div>
                       <div className="speaker-name">Sofia</div>
-                      <div className="speaker-tag">Learner</div>
+                      <div className="speaker-tag">Student</div>
                     </div>
                   </div>
 
@@ -211,25 +211,25 @@ export default function HeroSection() {
                   <div className="chat-bubble chat-bubble--incoming">
                     <div className="chat-bubble__sender">Kenji (Tokyo)</div>
                     <div className="chat-bubble__text">
-                      Hello! I want to practice my English interview tomorrow.
+                      Hi! I have a portrait shoot tomorrow. Any lighting tips?
                     </div>
                   </div>
 
                   <div className="chat-bubble chat-bubble--outgoing">
                     <div className="chat-bubble__text">
-                      Awesome! I am happy to helping you prep.
+                      Sure! Shoot near a window at f/1.8 for soft light.
                     </div>
                   </div>
 
                   {/* Correction widget inside chat */}
                   <div className="chat-correction-card">
                     <div className="correction-badge">
-                      <IconCheck size={12} /> Partner Correction
+                      <IconCheck size={12} /> Mentor Tip
                     </div>
                     <div className="correction-text">
-                      <span className="correction-strike">helping</span> ➔ <span className="correction-good">help</span> you prep.
+                      <span className="correction-strike">f/1.8</span> ➔ <span className="correction-good">f/2.8</span> for sharp eyes.
                     </div>
-                    <div className="correction-explain">Tip: Use bare infinitive after "happy to".</div>
+                    <div className="correction-explain">Tip: A slightly smaller aperture keeps both eyes in focus.</div>
                   </div>
                 </div>
               )}
@@ -238,7 +238,7 @@ export default function HeroSection() {
               <div className="phone-mockup__nav">
                 <span className="phone-nav-item phone-nav-item--active">💬 Messages</span>
                 <span className="phone-nav-item">👥 Connect</span>
-                <span className="phone-nav-item">🎙️ Voice</span>
+                <span className="phone-nav-item">📷 Photos</span>
                 <span className="phone-nav-item">👤 Me</span>
               </div>
             </div>
