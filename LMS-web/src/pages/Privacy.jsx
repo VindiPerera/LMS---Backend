@@ -14,7 +14,7 @@ export default function Privacy() {
         {/* Header */}
         <div className="legal-header">
           <Link to="/" className="legal-header__back">
-            ← Back to FaceTalk Overview
+            ← Back to Studio emotion Overview
           </Link>
           <div className="legal-header__tag">
             <IconShield size={14} />
@@ -57,14 +57,14 @@ export default function Privacy() {
           <main className="legal-content">
             <div className="legal-box-highlight">
               <p>
-                <strong>Your privacy is paramount.</strong> FaceTalk is dedicated to facilitating safe, respectful language exchange without compromising your personal identity, private messages, or audio streams.
+                <strong>Your privacy is paramount.</strong> Studio emotion is dedicated to facilitating safe, respectful language exchange without compromising your personal identity, private messages, or audio streams.
               </p>
             </div>
 
             <section id="overview">
               <h2>1. Privacy Overview</h2>
               <p>
-                This Privacy Policy describes how FaceTalk collects, utilizes, and protects your personal data when you use the FaceTalk mobile application and associated web interfaces. We never sell your personal information or conversations to data brokers or third-party advertisers.
+                This Privacy Policy describes how Studio emotion collects, utilizes, and protects your personal data when you use the Studio emotion mobile application and associated web interfaces. We never sell your personal information or conversations to data brokers or third-party advertisers.
               </p>
             </section>
 
@@ -87,7 +87,7 @@ export default function Privacy() {
             <section id="microphone">
               <h2>3. Microphone & Audio Permissions</h2>
               <p>
-                FaceTalk requires access to your device’s microphone strictly to enable Voice Rooms and 1-on-1 voice messaging.
+                Studio emotion requires access to your device’s microphone strictly to enable Voice Rooms and 1-on-1 voice messaging.
               </p>
               <div className="legal-box-highlight">
                 <p>
@@ -147,7 +147,7 @@ export default function Privacy() {
             <section id="children">
               <h2>9. Children’s Privacy</h2>
               <p>
-                FaceTalk is not intended for children under 13 years of age. We do not knowingly collect personal data from minors below this threshold. If we discover an account registered by an ineligible minor, it will be deleted promptly.
+                Studio emotion is not intended for children under 13 years of age. We do not knowingly collect personal data from minors below this threshold. If we discover an account registered by an ineligible minor, it will be deleted promptly.
               </p>
             </section>
 
@@ -155,10 +155,10 @@ export default function Privacy() {
               <h2>10. Contact Data Protection Officer</h2>
               <p>For inquiries regarding privacy, data rights, or GDPR inquiries, reach out to:</p>
               <div className="legal-box-highlight">
-                <p><strong>FaceTalk Data Protection Officer (DPO)</strong></p>
-                <p>Email: <code>privacy@facetalk-app.com</code></p>
+                <p><strong>Studio emotion Data Protection Officer (DPO)</strong></p>
+                <p>Email: <code>studioemotion87@gmail.com</code></p>
                 <p>Phone: <code>+94 77 555 9738</code></p>
-                <p>Address: 37/9, Mahakatuwana Rd, Homagama, Western Province, Sri Lanka</p>
+                <p>Address: 17E, 1/1, Stanly Thilakarathna Mawatha, Nugegoda, Sri Lanka</p>
                 <p>Response Time: Typically within 48 business hours</p>
               </div>
             </section>
